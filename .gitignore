@@ -1,0 +1,19 @@
+# Binaries / vendor blobs – not part of this repo
+*.bin
+*.jar
+*.exe
+*.zip
+*.dll
+*.pdb
+
+# Local build / test output
+dist/
+V2/
+original/
+work/
+firmware/
+*.log
+
+# OS
+Thumbs.db
+desktop.ini
