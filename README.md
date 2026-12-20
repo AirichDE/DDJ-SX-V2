@@ -9,6 +9,13 @@ robusten Windows-Updater, der typische Fehlerquellen vor dem Flash abfängt.
 > sind per `.gitignore` ausgeschlossen. Die Tools bauen die V2-Dateien lokal
 > aus deiner eigenen Kopie von `updater.bin` und `DDJ-SX_UpdaterApp_v1.07_2.jar`.
 
+## Fertige Dateien (Release)
+
+Wer nicht selbst bauen will: Im **[Release v2.00](https://github.com/AirichDE/DDJ-SX-V2/releases/tag/v2.00)**
+liegen `DDJSX-V2-Updater.exe`, `DDJ-SX_Updater_V2.jar` und `SHA256SUMS.txt`
+fertig zum Download. Die Binaries enthalten die modifizierte Firmware und
+sind deshalb nicht im Git-Tree, sondern nur als Release-Assets.
+
 ## Highlights
 
 - **USB-Power-Fix (iPad/iPhone):** Der USB-Config-Descriptor wird von
